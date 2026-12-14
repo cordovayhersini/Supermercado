@@ -1,0 +1,18 @@
+# Configuraciones locales
+.env
+.env.*
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Dependencias
+node_modules/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Copias de seguridad
+*.bak
+*.sql~
