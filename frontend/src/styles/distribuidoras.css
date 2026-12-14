@@ -1,0 +1,528 @@
+/* =========================
+   MODAL DISTRIBUIDORAS
+========================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-distribuidora-admin {
+  position: relative;
+
+  width: 1100px;
+  max-width: 95%;
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  background: #fff;
+  border-radius: 20px;
+
+  padding: 25px;
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,.15);
+
+  animation: aparecer .3s ease;
+}
+
+@keyframes aparecer {
+
+  from {
+
+    opacity: 0;
+    transform: translateY(-20px);
+
+  }
+
+  to {
+
+    opacity: 1;
+    transform: translateY(0);
+
+  }
+
+}
+
+.modal-distribuidora-admin h2 {
+
+  text-align: center;
+
+  color: #1f2937;
+
+  margin-bottom: 10px;
+
+}
+
+.subtitulo-distribuidora {
+
+  text-align: center;
+
+  color: #6b7280;
+
+  margin-bottom: 25px;
+
+  font-size: 14px;
+
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.contenedor-distribuidoras {
+
+  display: flex;
+
+  gap: 25px;
+
+}
+
+/* =========================
+   TABLA
+========================= */
+
+.panel-tabla-distribuidora {
+
+  flex: 2;
+
+  background: #f8fafc;
+
+  border-radius: 15px;
+
+  padding: 20px;
+
+}
+
+.panel-tabla-distribuidora h3 {
+
+  margin-bottom: 15px;
+
+}
+
+.panel-tabla-distribuidora table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+}
+
+.panel-tabla-distribuidora th {
+
+  background: #2563eb;
+
+  color: white;
+
+  padding: 14px;
+
+  text-align: left;
+
+}
+
+.panel-tabla-distribuidora td {
+
+  padding: 12px;
+
+  border-bottom: 1px solid #e5e7eb;
+
+}
+
+.panel-tabla-distribuidora tbody tr {
+
+  cursor: pointer;
+
+  transition: .25s;
+
+}
+
+.panel-tabla-distribuidora tbody tr:hover {
+
+  background: #dbeafe;
+
+}
+
+.fila-activa {
+
+  background: #bfdbfe !important;
+
+  font-weight: 600;
+
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.panel-formulario-distribuidora {
+
+  flex: 1;
+
+  background: #f8fafc;
+
+  border-radius: 15px;
+
+  padding: 20px;
+
+}
+
+.panel-formulario-distribuidora h3 {
+
+  margin-bottom: 20px;
+
+}
+
+.panel-formulario-distribuidora label {
+
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #374151;
+
+}
+
+.panel-formulario-distribuidora input,
+.panel-formulario-distribuidora textarea {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 12px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+
+}
+
+.panel-formulario-distribuidora textarea {
+
+  resize: vertical;
+
+  min-height: 90px;
+
+}
+
+.panel-formulario-distribuidora input:focus,
+.panel-formulario-distribuidora textarea:focus {
+
+  outline: none;
+
+  border-color: #2563eb;
+
+}
+
+.input-bloqueado {
+
+  background: #e5e7eb;
+
+  cursor: not-allowed;
+
+}
+
+/* =========================
+   INPUT CON ICONO
+========================= */
+
+.input-con-icono {
+
+  position: relative;
+
+}
+
+.btn-limpiar-input {
+
+  position: absolute;
+
+  right: 10px;
+
+  top: 35%;
+
+  transform: translateY(-50%);
+
+  border: none;
+
+  background: none;
+
+  cursor: pointer;
+
+}
+
+.btn-limpiar-input img {
+
+  width: 22px;
+
+  height: 22px;
+
+}
+
+/* =========================
+   TEXTO AYUDA
+========================= */
+
+.texto-ayuda {
+
+  color: #6b7280;
+
+  font-size: 13px;
+
+  margin-top: 10px;
+
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.acciones-distribuidora {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-top: 25px;
+
+}
+
+.acciones-secundarias {
+
+  display: flex;
+
+  gap: 10px;
+
+}
+
+.btn-principal-distribuidora {
+
+  width: 100%;
+
+  height: 55px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+}
+
+.btn-principal-distribuidora:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(
+      37,
+      99,
+      235,
+      .25
+    );
+
+}
+
+.btn-principal-distribuidora:disabled {
+
+  opacity: .7;
+
+  cursor: not-allowed;
+
+}
+
+.btn-volver-distribuidora {
+
+  flex: 1;
+
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #16a34a;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+}
+
+.btn-volver-distribuidora:hover {
+
+  background: #15803d;
+
+  transform: translateY(-2px);
+
+}
+
+.icono-boton {
+
+  width: 24px;
+
+  height: 24px;
+
+  object-fit: contain;
+
+}
+
+/* =========================
+   BOTÓN CERRAR
+========================= */
+
+.btn-cerrar-modal {
+
+  position: absolute;
+
+  top: 15px;
+
+  right: 15px;
+
+  width: 42px;
+
+  height: 42px;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  transition: .25s;
+
+}
+
+.btn-cerrar-modal:hover {
+
+  background: rgba(
+    239,
+    68,
+    68,
+    .1
+  );
+
+  transform: rotate(90deg);
+
+}
+
+.icono-cerrar {
+
+  width: 50px;
+
+  height: 50px;
+
+  object-fit: contain;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .contenedor-distribuidoras {
+
+    flex-direction: column;
+
+  }
+
+
+
+}
+
+.btn-eliminar-distribuidora {
+
+  flex: 1;
+
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #dc2626;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+}
+
+.btn-eliminar-distribuidora:hover {
+
+  background: #b91c1c;
+
+  transform: translateY(-2px);
+
+}

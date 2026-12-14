@@ -1,0 +1,180 @@
+.modal-stock{
+  width: 950px;
+  max-width: 95%;
+  background: #fff;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.modal-stock h2{
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1f2937;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.buscador-stock{
+  width: 100%;
+  padding: 14px 18px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.25s ease;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.buscador-stock:focus{
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.15);
+}
+
+.tabla-stock{
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.tabla-stock table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-stock thead{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.tabla-stock th{
+  background: #2563eb;
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.tabla-stock td{
+  padding: 13px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+  color: #374151;
+}
+
+.tabla-stock tr{
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tabla-stock tbody tr:hover{
+  background: #eff6ff;
+  transform: scale(1.002);
+}
+
+.fila-stock-activa{
+  background: #dbeafe !important;
+}
+
+.fila-stock-activa td{
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+.producto-stock{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 18px;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    #eff6ff,
+    #dbeafe
+  );
+  border: 1px solid #bfdbfe;
+}
+
+.producto-stock h3{
+  margin: 0;
+  color: #1e40af;
+  font-size: 20px;
+}
+
+.producto-stock p{
+  margin-top: 8px;
+  color: #475569;
+  font-size: 15px;
+}
+
+.stock-formulario{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stock-formulario input{
+  padding: 13px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.stock-formulario input:focus{
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.15);
+}
+
+.stock-info{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.stock-card{
+  flex: 1;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+}
+
+.stock-card h4{
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.stock-card span{
+  display: block;
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+@media (max-width: 768px){
+
+  .modal-stock{
+    width: 100%;
+    padding: 15px;
+  }
+
+  .stock-formulario{
+    grid-template-columns: 1fr;
+  }
+
+  .stock-info{
+    flex-direction: column;
+  }
+
+}

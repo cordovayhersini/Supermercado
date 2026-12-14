@@ -1,0 +1,112 @@
+.historial-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.historial-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.tabla-contenedor {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.tabla-historial {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-historial thead {
+  background: #2563eb;
+}
+
+.tabla-historial th {
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tabla-historial td {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tabla-historial tbody tr {
+  transition: all 0.2s ease;
+}
+
+.tabla-historial tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.badge-id {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.total-venta {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.cliente-vacio {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.cliente-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cliente-info small {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.sin-ventas {
+  text-align: center;
+  padding: 25px;
+  color: #6b7280;
+}
+
+/* Scroll horizontal elegante */
+@media (max-width: 992px) {
+
+  .tabla-contenedor {
+    overflow-x: auto;
+  }
+
+  .tabla-historial {
+    min-width: 850px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .historial-container {
+    padding: 12px;
+  }
+
+  .historial-titulo {
+    font-size: 20px;
+  }
+
+}
